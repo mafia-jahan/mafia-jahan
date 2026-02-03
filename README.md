@@ -1,4 +1,4 @@
-## Hi 👋-  I’m @Mafia
+## Hi 👋-  I’m @MJ
 - 👀 I’m interested in Android App Development, Kotlin, and IoT projects
 - 🌱 I’m currently learning Kotlin, Jetpack Compose, and Firebase
 - 💞️ I’m looking to collaborate on beginner-friendly Android and IoT projects on GitHub
